@@ -1,0 +1,6 @@
+interface:
+  display_name: "WeChat Mini Program Workflow"
+  short_description: "Reliable workflow for building and shipping WeChat mini programs"
+  default_prompt: "Use $wechat-miniapp-workflow to set up and verify this WeChat mini-program project."
+policy:
+  allow_implicit_invocation: true
